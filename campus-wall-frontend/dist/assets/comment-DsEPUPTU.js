@@ -1,0 +1,1 @@
+import{t as e}from"./request-pnjFWM2e.js";var t=t=>e.get(`/api/comments/post/${t}`),n=t=>e.post(`/api/comments/add`,t);export{n,t};
